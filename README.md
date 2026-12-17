@@ -30,7 +30,6 @@ Proyek ini mendemonstrasikan implementasi **Stable Diffusion** dan **Segment Any
 
 Membandingkan nilai *guidance scale* **3.0, 7.5, dan 12.0** dengan prompt, seed, dan jumlah inference steps yang sama. Eksperimen ini memperlihatkan pengaruh tingkat kepatuhan hasil gambar terhadap prompt.
 
-**Screenshot yang perlu dipasang:** `02-guidance-scale-comparison.png`
 
 ![Guidance Scale Comparison](assets/screenshots/02-guidance-scale-comparison.png)
 
@@ -38,7 +37,6 @@ Membandingkan nilai *guidance scale* **3.0, 7.5, dan 12.0** dengan prompt, seed,
 
 Membandingkan hasil generasi dengan **10 dan 50 inference steps** menggunakan seed dan guidance scale yang sama.
 
-**Screenshot yang perlu dipasang:** `03-inference-steps-comparison.png`
 
 ![Inference Steps Comparison](assets/screenshots/03-inference-steps-comparison.png)
 
@@ -56,7 +54,6 @@ Hasil awal generasi gambar astronaut di permukaan Bulan berdasarkan prompt teks.
 
 Empat variasi gambar yang dihasilkan dari satu prompt untuk memperlihatkan variasi output model.
 
-**Screenshot yang perlu dipasang:** `04-batch-generation.png`
 
 ![Batch Generation](assets/screenshots/04-batch-generation.png)
 
@@ -64,10 +61,6 @@ Empat variasi gambar yang dihasilkan dari satu prompt untuk memperlihatkan varia
 
 Perbandingan hasil generasi menggunakan tiga scheduler yang diuji di notebook.
 
-**Screenshot yang perlu dipasang:**
-- `05-scheduler-euler-a.png`
-- `06-scheduler-dpmpp.png`
-- `07-scheduler-ddim.png`
 
 | Euler Ancestral (Euler A) | DPM++ |
 |---|---|
@@ -81,17 +74,12 @@ Perbandingan hasil generasi menggunakan tiga scheduler yang diuji di notebook.
 
 Perbandingan gambar dasar dan hasil penyempurnaan menggunakan pipeline *image-to-image*.
 
-**Screenshot yang perlu dipasang:** `08-base-vs-refiner.png`
 
 ![Image-to-Image Refinement](assets/screenshots/08-base-vs-refiner.png)
 
 ### 5. Manual Masking & Inpainting
 
 Mask dibuat secara manual untuk menentukan area yang akan diganti. Pipeline *inpainting* kemudian mengisi area tersebut berdasarkan prompt.
-
-**Screenshot yang perlu dipasang:**
-- `09-manual-masking.png` — tampilan gambar dan area mask.
-- `10-inpainting-result.png` — hasil akhir setelah area mask diisi ulang.
 
 ![Manual Masking](assets/screenshots/09-manual-masking.png)
 
@@ -101,7 +89,6 @@ Mask dibuat secara manual untuk menentukan area yang akan diganti. Pipeline *inp
 
 SAM digunakan untuk menghasilkan kandidat mask. Notebook memilih mask berdasarkan area terbesar yang terdeteksi, lalu menampilkan mask tersebut.
 
-**Screenshot yang perlu dipasang:** `11-automatic-segmentation-mask.png`
 
 ![SAM Segmentation Mask](assets/screenshots/11-automatic-segmentation-mask.png)
 
@@ -109,7 +96,6 @@ SAM digunakan untuk menghasilkan kandidat mask. Notebook memilih mask berdasarka
 
 Mask hasil segmentasi otomatis digunakan pada pipeline *inpainting* untuk menghasilkan objek/area baru sesuai prompt.
 
-**Screenshot yang perlu dipasang:** `12-automatic-inpainting.png`
 
 ![Automatic Inpainting Result](assets/screenshots/12-automatic-inpainting.png)
 
@@ -117,7 +103,6 @@ Mask hasil segmentasi otomatis digunakan pada pipeline *inpainting* untuk mengha
 
 Kanvas diperluas ke sisi kiri, kemudian area tambahan diisi menggunakan pipeline *inpainting* agar menyatu dengan gambar awal.
 
-**Screenshot yang perlu dipasang:** `13-outpainting.png`
 
 ![Outpainting Result](assets/screenshots/13-outpainting.png)
 
@@ -125,7 +110,6 @@ Kanvas diperluas ke sisi kiri, kemudian area tambahan diisi menggunakan pipeline
 
 Kanvas diperluas ke beberapa sisi dengan gambar awal ditempatkan di bagian tengah, sehingga model menghasilkan komposisi pemandangan yang lebih luas.
 
-**Screenshot yang perlu dipasang:** `14-zoom-out-outpainting.png`
 
 ![Zoom-out Outpainting Result](assets/screenshots/14-zoom-out-outpainting.png)
 
@@ -169,6 +153,6 @@ Notebook dapat dijalankan menggunakan Google Colab atau Jupyter Notebook. Lingku
 
 ## ℹ️ Catatan
 
-- Screenshot pada bagian dokumentasi sebaiknya diambil dari output notebook setelah cell terkait berhasil dijalankan.
-- Hasil generasi dapat berbeda ketika notebook dijalankan ulang, bergantung pada seed, versi library, konfigurasi scheduler, dan lingkungan komputasi.
+- Dokumentasi ini menampilkan hasil visual dari eksperimen Generative AI yang dilakukan selama pengerjaan proyek.
+- Hasil generasi dapat berbeda bergantung pada seed, versi library, konfigurasi scheduler, dan lingkungan komputasi.
 - Proyek ini dikembangkan sebagai bagian dari tugas akhir sertifikasi Generative AI di Dicoding Indonesia.
