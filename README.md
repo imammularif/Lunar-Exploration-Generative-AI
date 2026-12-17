@@ -4,25 +4,25 @@ Proyek ini mendemonstrasikan implementasi **Stable Diffusion** dan **Segment Any
 
 ## 🚀 Fitur Utama
 
-- **Text-to-Image Generation** — menghasilkan gambar astronaut di permukaan Bulan dari prompt teks.
-- **Parameter Experimentation** — membandingkan pengaruh *Guidance Scale* dan *Inference Steps* terhadap hasil generasi.
-- **Batch Image Generation** — menghasilkan beberapa variasi gambar dari satu prompt.
-- **Scheduler Comparison** — membandingkan hasil dari scheduler Euler Ancestral, DPM++, dan DDIM.
-- **Image-to-Image Refinement** — menyempurnakan gambar awal menggunakan pipeline *image-to-image*.
-- **Manual Inpainting** — mengganti area tertentu berdasarkan mask yang dibuat secara manual.
-- **Automatic Segmentation & Inpainting** — menggunakan SAM untuk menghasilkan mask otomatis, kemudian melakukan *inpainting*.
-- **Outpainting & Zoom Out** — memperluas kanvas dan menghasilkan area gambar baru di sekitar gambar asli.
+- **Text-to-Image Generation** - menghasilkan gambar astronaut di permukaan Bulan dari prompt teks.
+- **Parameter Experimentation** - membandingkan pengaruh *Guidance Scale* dan *Inference Steps* terhadap hasil generasi.
+- **Batch Image Generation** - menghasilkan beberapa variasi gambar dari satu prompt.
+- **Scheduler Comparison** - membandingkan hasil dari scheduler Euler Ancestral, DPM++, dan DDIM.
+- **Image-to-Image Refinement** - menyempurnakan gambar awal menggunakan pipeline *image-to-image*.
+- **Manual Inpainting** - mengganti area tertentu berdasarkan mask yang dibuat secara manual.
+- **Automatic Segmentation & Inpainting** - menggunakan SAM untuk menghasilkan mask otomatis, kemudian melakukan *inpainting*.
+- **Outpainting & Zoom Out** - memperluas kanvas dan menghasilkan area gambar baru di sekitar gambar asli.
 
 ## 🛠️ Teknologi yang Digunakan
 
-- **Python** — bahasa pemrograman utama.
-- **PyTorch** — framework untuk komputasi dan eksekusi model.
-- **Hugging Face Diffusers** — pipeline Stable Diffusion untuk generasi dan manipulasi gambar.
-- **Stable Diffusion v1.5** — model dasar untuk *text-to-image* dan *image-to-image*.
-- **Stable Diffusion Inpainting** — pipeline untuk mengisi ulang area yang ditandai mask.
-- **Segment Anything Model (SAM)** — menghasilkan segmentasi dan mask objek.
-- **PIL (Pillow), NumPy, dan OpenCV** — pemrosesan gambar dan mask.
-- **Matplotlib** — visualisasi hasil eksperimen.
+- **Python** - bahasa pemrograman utama.
+- **PyTorch** - framework untuk komputasi dan eksekusi model.
+- **Hugging Face Diffusers** - pipeline Stable Diffusion untuk generasi dan manipulasi gambar.
+- **Stable Diffusion v1.5** - model dasar untuk *text-to-image* dan *image-to-image*.
+- **Stable Diffusion Inpainting** - pipeline untuk mengisi ulang area yang ditandai mask.
+- **Segment Anything Model (SAM)** - menghasilkan segmentasi dan mask objek.
+- **PIL (Pillow), NumPy, dan OpenCV** - pemrosesan gambar dan mask.
+- **Matplotlib** - visualisasi hasil eksperimen.
 
 ## 📊 Eksperimen Parameter
 
