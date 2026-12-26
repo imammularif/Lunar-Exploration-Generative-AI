@@ -70,6 +70,8 @@ Empat variasi gambar yang dihasilkan dari satu prompt untuk memperlihatkan varia
 
 Perbandingan hasil generasi menggunakan tiga scheduler yang diuji di notebook.
 
+**Euler Ancestral (Euler A) dan DPM++**
+
 | Euler Ancestral (Euler A) | DPM++ |
 |---|---|
 | ![Euler A](assets/screenshots/05-scheduler-euler-a.png) | ![DPM++](assets/screenshots/06-scheduler-dpmpp.png) |
@@ -119,31 +121,6 @@ Kanvas diperluas ke sisi kiri, kemudian area tambahan diisi menggunakan pipeline
 Kanvas diperluas ke beberapa sisi dengan gambar awal ditempatkan di bagian tengah, sehingga model menghasilkan komposisi pemandangan yang lebih luas.
 
 ![Zoom-out Outpainting Result](assets/screenshots/14-zoom-out-outpainting.png)
-
-## 📁 Struktur Repository
-
-```text
-Lunar-Exploration-Generative-AI/
-├── assets/
-│   ├── lunar bg.jpeg
-│   └── screenshots/
-│       ├── 01-text-to-image.png
-│       ├── 02-guidance-scale-comparison.png
-│       ├── 03-inference-steps-comparison.png
-│       ├── 04-batch-generation.png
-│       ├── 05-scheduler-euler-a.png
-│       ├── 06-scheduler-dpmpp.png
-│       ├── 07-scheduler-ddim.png
-│       ├── 08-base-vs-refiner.png
-│       ├── 09-manual-masking.png
-│       ├── 10-inpainting-result.png
-│       ├── 11-automatic-segmentation-mask.png
-│       ├── 12-automatic-inpainting.png
-│       ├── 13-outpainting.png
-│       └── 14-zoom-out-outpainting.png
-├── Pipeline_submission_BFGAI_Imammul_Arif_ipynb.ipynb
-└── README.md
-```
 
 ## 💻 Panduan Menjalankan Notebook
 
