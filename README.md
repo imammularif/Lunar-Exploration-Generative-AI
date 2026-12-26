@@ -1,151 +1,131 @@
 # 🌕 Lunar Exploration: Generative AI & Image Manipulation
 
-\<p align="center">
-&#x20; \<img src="assets/lunar%20bg.jpeg" width="100%" alt="Lunar Exploration - Generative AI and Image Manipulation Banner">
-\</p>
+<p align="center">
+  <img src="assets/lunar%20bg.jpeg" width="100%" alt="Lunar Exploration Cover">
+</p>
 
-\<p align="center">
-&#x20; \<strong>Exploring AI-powered image generation, segmentation, and manipulation.\</strong>
-&#x20; \<br>
-&#x20; Stable Diffusion · Segment Anything Model · Computer Vision
-\</p>
+<p align="center">
+  <em>Generative AI · Stable Diffusion · Segment Anything Model · Image Manipulation</em>
+</p>
 
 ---
 
 ## 📌 Project Overview
 
-**Lunar Exploration: Generative AI & Image Manipulation** is a project demonstrating the implementation of **Stable Diffusion** and **Segment Anything Model (SAM)** for AI-powered image generation and image manipulation.
+Proyek ini mendemonstrasikan implementasi **Stable Diffusion** dan **Segment Anything Model (SAM)** untuk pembuatan dan penyuntingan gambar berbasis kecerdasan buatan. Proyek mencakup alur kerja dari *Text-to-Image* dan *Image-to-Image* hingga manipulasi gambar menggunakan *Inpainting* dan *Outpainting*.
 
-The project explores an end-to-end workflow, starting from text-to-image generation and image-to-image refinement to advanced image manipulation techniques, including inpainting and outpainting.
+## 🚀 Fitur Utama
 
-Using various model configurations and image processing techniques, this project investigates how generative AI can create, refine, modify, and extend visual compositions.
+- **Text-to-Image Generation** - menghasilkan gambar astronaut di permukaan Bulan dari prompt teks.
+- **Parameter Experimentation** - membandingkan pengaruh *Guidance Scale* dan *Inference Steps* terhadap hasil generasi.
+- **Batch Image Generation** - menghasilkan beberapa variasi gambar dari satu prompt.
+- **Scheduler Comparison** - membandingkan hasil dari scheduler Euler Ancestral, DPM++, dan DDIM.
+- **Image-to-Image Refinement** - menyempurnakan gambar awal menggunakan pipeline *image-to-image*.
+- **Manual Inpainting** - mengganti area tertentu berdasarkan mask yang dibuat secara manual.
+- **Automatic Segmentation & Inpainting** - menggunakan SAM untuk menghasilkan mask otomatis, kemudian melakukan *inpainting*.
+- **Outpainting & Zoom Out** - memperluas kanvas dan menghasilkan area gambar baru di sekitar gambar asli.
 
-## 🚀 Key Features
+## 🛠️ Teknologi yang Digunakan
 
-- **Text-to-Image Generation** — Generate astronaut images on the lunar surface from text prompts.
-- **Parameter Experimentation** — Compare the effects of Guidance Scale and Inference Steps on generated outputs.
-- **Batch Image Generation** — Generate multiple image variations from a single prompt.
-- **Scheduler Comparison** — Evaluate different schedulers, including Euler Ancestral, DPM++, and DDIM.
-- **Image-to-Image Refinement** — Refine existing images using the image-to-image pipeline.
-- **Manual Inpainting** — Replace selected image regions using manually created masks.
-- **Automatic Segmentation & Inpainting** — Generate object masks automatically with SAM and use them for image inpainting.
-- **Outpainting & Zoom Out** — Extend the original image canvas and generate new surrounding visual content.
+- **Python** - bahasa pemrograman utama.
+- **PyTorch** - framework untuk komputasi dan eksekusi model.
+- **Hugging Face Diffusers** - pipeline Stable Diffusion untuk generasi dan manipulasi gambar.
+- **Stable Diffusion v1.5** - model dasar untuk *text-to-image* dan *image-to-image*.
+- **Stable Diffusion Inpainting** - pipeline untuk mengisi ulang area yang ditandai mask.
+- **Segment Anything Model (SAM)** - menghasilkan segmentasi dan mask objek.
+- **PIL (Pillow), NumPy, dan OpenCV** - pemrosesan gambar dan mask.
+- **Matplotlib** - visualisasi hasil eksperimen.
 
-## 🛠️ Technology Stack
-
-| Technology                   | Purpose                                                |
-| ---------------------------- | ------------------------------------------------------ |
-| Python                       | Primary programming language                           |
-| PyTorch                      | Deep learning framework and model execution            |
-| Hugging Face Diffusers       | Stable Diffusion generation and manipulation pipelines |
-| Stable Diffusion v1.5        | Base text-to-image and image-to-image model            |
-| Stable Diffusion Inpainting  | Mask-based image reconstruction                        |
-| Segment Anything Model (SAM) | Automatic image segmentation and mask generation       |
-| PIL (Pillow)                 | Image processing                                       |
-| NumPy                        | Numerical operations and array manipulation            |
-| OpenCV                       | Image and mask processing                              |
-| Matplotlib                   | Experiment visualization                               |
-
-## 📊 Parameter Experiments
+## 📊 Eksperimen Parameter
 
 ### 1. Guidance Scale (CFG)
 
-This experiment compares three Guidance Scale values: **3.0, 7.5, and 12.0**.
+Membandingkan nilai *guidance scale* **3.0, 7.5, dan 12.0** dengan prompt, seed, dan jumlah inference steps yang sama. Eksperimen ini memperlihatkan pengaruh tingkat kepatuhan hasil gambar terhadap prompt.
 
-The prompt, seed, and inference steps are kept consistent to observe how different guidance values influence prompt adherence and image generation results.
-
-
+![Guidance Scale Comparison](assets/screenshots/02-guidance-scale-comparison.png)
 
 ### 2. Inference Steps
 
-This experiment compares image generation using **10 and 50 inference steps**, while maintaining the same seed and guidance scale.
+Membandingkan hasil generasi dengan **10 dan 50 inference steps** menggunakan seed dan guidance scale yang sama.
 
-The comparison demonstrates the effect of inference steps on the generated image results.
+![Inference Steps Comparison](assets/screenshots/03-inference-steps-comparison.png)
 
-
-
-## 🖼️ Project Demonstrations
+## 🖼️ Hasil Demonstrasi
 
 ### 1. Text-to-Image Generation
 
-Initial image generation of an astronaut standing on the lunar surface using a text prompt and Stable Diffusion v1.5.
+Hasil awal generasi gambar astronaut di permukaan Bulan berdasarkan prompt teks.
 
+**Screenshot:** `01-text-to-image.png`
 
+![Text-to-Image Result](assets/screenshots/01-text-to-image.png)
 
 ### 2. Batch Image Generation
 
-Four different image variations generated from a single prompt to demonstrate the diversity of generative AI outputs.
+Empat variasi gambar yang dihasilkan dari satu prompt untuk memperlihatkan variasi output model.
 
-
+![Batch Generation](assets/screenshots/04-batch-generation.png)
 
 ### 3. Scheduler Comparison
 
-Comparison of generated images using three different schedulers to explore their respective output characteristics.
+Perbandingan hasil generasi menggunakan tiga scheduler yang diuji di notebook.
 
-**Euler Ancestral (Euler A) vs. DPM++**
+| Euler Ancestral (Euler A) | DPM++ |
+|---|---|
+| ![Euler A](assets/screenshots/05-scheduler-euler-a.png) | ![DPM++](assets/screenshots/06-scheduler-dpmpp.png) |
 
-| Euler Ancestral | DPM++ |
-| --------------- | ----- |
-|                 |       |
+**DDIM**
 
-**DDIM Scheduler**
-
-
+![DDIM](assets/screenshots/07-scheduler-ddim.png)
 
 ### 4. Image-to-Image Refinement
 
-Comparison between the original base image and the refined output generated using the image-to-image pipeline.
+Perbandingan gambar dasar dan hasil penyempurnaan menggunakan pipeline *image-to-image*.
 
-
+![Image-to-Image Refinement](assets/screenshots/08-base-vs-refiner.png)
 
 ### 5. Manual Masking & Inpainting
 
-A manually created mask defines the specific image region to be modified. The inpainting pipeline then reconstructs the selected area based on a text prompt.
+Mask dibuat secara manual untuk menentukan area yang akan diganti. Pipeline *inpainting* kemudian mengisi area tersebut berdasarkan prompt.
 
 **Manual Masking**
 
+![Manual Masking](assets/screenshots/09-manual-masking.png)
 
+**Manual Inpainting Result**
 
-**Inpainting Result**
-
-
+![Manual Inpainting Result](assets/screenshots/10-inpainting-result.png)
 
 ### 6. Automatic Segmentation with SAM
 
-The Segment Anything Model (SAM) generates candidate segmentation masks from the input image.
+SAM digunakan untuk menghasilkan kandidat mask. Notebook memilih mask berdasarkan area terbesar yang terdeteksi, lalu menampilkan mask tersebut.
 
-The notebook selects the largest detected mask region and visualizes the resulting segmentation.
-
-
+![SAM Segmentation Mask](assets/screenshots/11-automatic-segmentation-mask.png)
 
 ### 7. Automatic Inpainting
 
-The automatically generated segmentation mask is passed to the inpainting pipeline to replace the selected object or image region based on a new text prompt.
+Mask hasil segmentasi otomatis digunakan pada pipeline *inpainting* untuk menghasilkan objek/area baru sesuai prompt.
 
-
+![Automatic Inpainting Result](assets/screenshots/12-automatic-inpainting.png)
 
 ### 8. Outpainting
 
-The original image canvas is extended toward the left side. The newly created area is then filled using the inpainting pipeline to produce a visually consistent composition.
+Kanvas diperluas ke sisi kiri, kemudian area tambahan diisi menggunakan pipeline *inpainting* agar menyatu dengan gambar awal.
 
+![Outpainting Result](assets/screenshots/13-outpainting.png)
 
+### 9. Zoom-out Outpainting
 
-### 9. Zoom-Out Outpainting
+Kanvas diperluas ke beberapa sisi dengan gambar awal ditempatkan di bagian tengah, sehingga model menghasilkan komposisi pemandangan yang lebih luas.
 
-The canvas is expanded in multiple directions, positioning the original image in the center.
+![Zoom-out Outpainting Result](assets/screenshots/14-zoom-out-outpainting.png)
 
-The model generates additional surrounding visual content to create a wider scene composition.
-
-
-
-## 📁 Repository Structure
+## 📁 Struktur Repository
 
 ```text
 Lunar-Exploration-Generative-AI/
-│
 ├── assets/
 │   ├── lunar bg.jpeg
-│   │
 │   └── screenshots/
 │       ├── 01-text-to-image.png
 │       ├── 02-guidance-scale-comparison.png
@@ -161,19 +141,15 @@ Lunar-Exploration-Generative-AI/
 │       ├── 12-automatic-inpainting.png
 │       ├── 13-outpainting.png
 │       └── 14-zoom-out-outpainting.png
-│
 ├── Pipeline_submission_BFGAI_Imammul_Arif_ipynb.ipynb
-│
 └── README.md
 ```
 
-## 💻 Getting Started
+## 💻 Panduan Menjalankan Notebook
 
-This project can be executed using **Google Colab** or **Jupyter Notebook**.
+Notebook dapat dijalankan menggunakan Google Colab atau Jupyter Notebook. Lingkungan dengan GPU yang mendukung CUDA direkomendasikan karena proses inferensi Stable Diffusion membutuhkan komputasi yang cukup besar.
 
-A GPU-enabled environment with CUDA support is recommended because Stable Diffusion inference requires substantial computational resources.
-
-### 1. Clone the Repository
+### 1. Clone Repository
 
 ```bash
 git clone https://github.com/imammularif/Lunar-Exploration-Generative-AI.git
@@ -181,25 +157,30 @@ git clone https://github.com/imammularif/Lunar-Exploration-Generative-AI.git
 
 ### 2. Open the Notebook
 
-Open the following notebook using Google Colab or Jupyter Notebook:
+Buka file notebook berikut menggunakan Google Colab atau Jupyter Notebook:
 
 `Pipeline_submission_BFGAI_Imammul_Arif_ipynb.ipynb`
 
 ### 3. Configure the Runtime
 
-Set up a GPU runtime if available and ensure that the required dependencies are installed.
+Siapkan runtime GPU jika tersedia.
 
 ### 4. Run the Notebook
 
-Execute the notebook cells sequentially, including dependency installation, model loading, image generation, and image manipulation experiments.
+Jalankan setiap cell secara berurutan, termasuk instalasi dependency dan pemuatan model.
 
-## 📝 Notes
+## ℹ️ Catatan
 
-- This repository documents the visual outputs and experiments conducted throughout the project.
-- Generated results may vary depending on random seeds, library versions, scheduler configurations, and computational environments.
-- GPU acceleration is recommended for more efficient model inference.
-- This project was developed as part of the **Generative AI Certification Final Project at Dicoding Indonesia**.
+- Dokumentasi ini menampilkan hasil visual dari eksperimen Generative AI yang dilakukan selama pengerjaan proyek.
+- Hasil generasi dapat berbeda bergantung pada seed, versi library, konfigurasi scheduler, dan lingkungan komputasi.
+- Proyek ini dikembangkan sebagai bagian dari tugas akhir sertifikasi Generative AI di **Dicoding Indonesia**.
 
 ---
 
-\<p align="center">   \<strong>Lunar Exploration: Generative AI & Image Manipulation\</strong>   \<br>   \<sub>Exploring the possibilities of generative AI through image generation and manipulation.\</sub>   \<br>\<br>   Developed by \<strong>Imammul Arif\</strong> \</p>
+<p align="center">
+  <strong>Lunar Exploration: Generative AI & Image Manipulation</strong>
+  <br>
+  <sub>Exploring the possibilities of generative AI through image generation and manipulation.</sub>
+  <br><br>
+  Developed by <strong>Imammul Arif</strong>
+</p>
