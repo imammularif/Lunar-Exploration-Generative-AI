@@ -1,7 +1,7 @@
 # 🌕 Lunar Exploration: Generative AI & Image Manipulation
 
 <p align="center">
-  <img src="assets/lunar%20bg.jpeg" width="100%" alt="Lunar Exploration Cover">
+  <img src="assets/screenshots/lunar%20bg.jpeg" width="100%" alt="Lunar Exploration Cover">
 </p>
 
 <p align="center">
